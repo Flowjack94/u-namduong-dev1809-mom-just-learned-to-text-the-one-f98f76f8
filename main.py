@@ -3,7 +3,8 @@ from pathlib import Path
 
 # One text from a mom who just learned to text: all caps, an autocorrect
 # ambush, a secret sent to the family group, and the classic sign-off.
-# Gate: 1-120 characters, one line, written verbatim to entry.txt.
+# Gate: 1-120 characters (this line is 111), one line, written
+# verbatim to entry.txt with a trailing newline.
 
 ENTRY = (
     "DO NOT TELL DAD ABOUT HIS SURPRISE PANTY SATURDAY. THIS IS MOM. "
